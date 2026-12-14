@@ -5,9 +5,9 @@ class Solution {
             if (set.contains(nums[i])){
                 return nums[i];
             }
-            else{
-                set.add(nums[i]);
-            }
+            
+            set.add(nums[i]);
+            
             
             
 
