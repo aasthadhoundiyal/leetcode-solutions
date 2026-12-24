@@ -2,12 +2,12 @@
 class Solution {
     public String reverseWords(String s) {
         int mark = s.length()  ;
-        String str = "";
+        StringBuilder str = new StringBuilder();
         for (int i=s.length()-1 ; i>=0 ; i--){
             if(s.charAt(i) == ' '){
                 if (i+1 < mark){
-                    str+= s.substring(i+1,mark);
-                    str+= " ";
+                    str.append(s.substring(i+1,mark));
+                    str.append(" ");
             
                      
 
@@ -17,8 +17,12 @@ class Solution {
                 
             }
         }
-        str+= s.substring(0,mark);
-        return str.trim();
+        if (mark>0){
+            str.append(s.substring(0,mark));
+
+        }
+        
+        return str.toString().trim();
         
     }
 }
